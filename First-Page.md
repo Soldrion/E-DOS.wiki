@@ -1,0 +1,2 @@
+Welcome to the E-DOS wiki!
+This project is similar to LFS in a sense that is it meant to create a ""linux"" """system""" from scratch. But, in reality it is really just a simulation of one, and not an actual OS with a kernel, shell, packages, etc. This is just meant to show proof that I can code a terminal, really. It's fun to goof around with, and I plan on adding all base linux commands with full functionality.
